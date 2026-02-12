@@ -21,7 +21,7 @@ Create a web-based dashboard to visualize project progress across all projects i
 ## Architecture
 
 ### Hosting
-- **VM:** dashdaddy (TrueNAS Incus container)
+- **VM:** dashdaddy (TrueNAS VM at 10.0.10.11)
 - **Framework:** R Shiny (consistent with other dashboards)
 - **Data Source:** Parse markdown files from NAS share
 
@@ -57,8 +57,8 @@ I:\Projects\*\*\PROJECT_LOG.md ───┘
 ## To-Do
 
 ### Phase 1: Infrastructure
-- [ ] Verify dashdaddy VM exists and is accessible
-- [ ] Install R and Shiny Server on dashdaddy
+- [x] Verify dashdaddy VM exists and is accessible - **2026-02-12** (confirmed running, SSH works)
+- [x] Install R and Shiny Server on dashdaddy - **2026-01-11** (installed for dummy-campaign)
 - [ ] Mount NAS Projects share to dashdaddy
 - [ ] Create project directory structure
 
@@ -106,12 +106,23 @@ I:\Projects\*\*\PROJECT_LOG.md ───┘
 ### 2025-12-31: Project Created
 - Created project directory and initial PROJECT-LOG
 - Goal: centralized dashboard for tracking all project progress
-- Will host on dashdaddy VM (TrueNAS Incus container)
+- Will host on dashdaddy VM (TrueNAS VM)
 - R Shiny chosen for consistency with other dashboard projects
 
 ---
 
 ## Session Log
+
+### Session 2: 2026-02-12 - Repository Setup
+**Status:** Blocked → Planning (VM network issue resolved)
+
+**Updates:**
+- DashDaddy VM is now accessible and running (network issue resolved in Jan 2026 via Cloudflare Tunnel)
+- R and Shiny Server already installed (used by dummy-campaign and pyle-golf)
+- Initialized git repo, pushed to https://github.com/michaelbpyle/project-tracker
+- Remaining blocker: NAS Projects share not yet mounted to dashdaddy
+
+---
 
 ### Session 1: 2025-12-31 - Project Initialization
 **Status:** Planning → Blocked (VM network issue)
